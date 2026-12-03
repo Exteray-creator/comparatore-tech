@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Confronta PC economici, portatili e accessori tech: consigli e prezzi indicativi per creare il tuo setup.">
+  <meta name="theme-color" content="#090d16">
+  <title>Migliori Setup &amp; Tech Economici</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#090d16",
+            panel: "#111827",
+            accent: "#67e8f9",
+            violet: "#a78bfa"
+          },
+          boxShadow: {
+            glow: "0 0 40px rgba(103,232,249,.10)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #090d16; }
+    .focus-ring:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
+  </style>
+</head>
+<body class="min-h-screen bg-ink text-slate-100 antialiased selection:bg-cyan-300 selection:text-slate-950">
+  <header class="relative overflow-hidden border-b border-white/10">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(103,232,249,.14),transparent_45%),radial-gradient(ellipse_at_top_left,rgba(167,139,250,.12),transparent_38%)]"></div>
+    <nav class="relative mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8" aria-label="Navigazione principale">
+      <a class="focus-ring flex items-center gap-3 rounded-lg font-bold tracking-tight" href="#" aria-label="Migliori Setup & Tech Economici, home">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-cyan-300 text-slate-950" aria-hidden="true">⌁</span>
+        <span>setup<span class="text-cyan-300">smart</span><span class="text-slate-500">.it</span></span>
+      </a>
+      <a class="focus-ring rounded-full border border-white/15 px-4 py-2 text-sm text-slate-300 transition hover:border-cyan-300/60 hover:text-white" href="#catalogo">Esplora i consigli <span aria-hidden="true">↓</span></a>
+    </nav>
+    <div class="relative mx-auto grid max-w-7xl gap-10 px-5 pb-16 pt-12 lg:grid-cols-[1.2fr_.8fr] lg:px-8 lg:pb-24 lg:pt-20">
+      <div>
+        <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[.18em] text-cyan-200"><span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span> Tech alla portata di tutti</p>
+        <h1 class="max-w-3xl text-4xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Il setup giusto.<br><span class="bg-gradient-to-r from-cyan-200 via-cyan-300 to-violet-300 bg-clip-text text-transparent">Senza spendere troppo.</span></h1>
+        <p class="mt-6 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg">Confronti chiari, componenti sensati e accessori utili per studio, lavoro e gaming. Selezioniamo idee per ogni budget, senza complicazioni.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="focus-ring rounded-xl bg-cyan-300 px-5 py-3 font-bold text-slate-950 transition hover:bg-cyan-200" href="#catalogo">Trova il tuo setup <span aria-hidden="true">→</span></a>
+          <a class="focus-ring rounded-xl border border-white/15 px-5 py-3 font-semibold text-slate-200 transition hover:bg-white/5" href="#confronto">Confronto rapido</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-3 self-center">
+        <div class="rounded-2xl border border-white/10 bg-white/[.04] p-5 shadow-glow">
+          <p class="text-3xl font-black text-cyan-200">400€</p><p class="mt-2 text-sm text-slate-400">per iniziare a giocare</p>
+        </div>
+        <div class="mt-8 rounded-2xl border border-white/10 bg-white/[.04] p-5">
+          <p class="text-3xl font-black text-violet-200">10</p><p class="mt-2 text-sm text-slate-400">idee da confrontare</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[.04] p-5">
+          <p class="text-3xl font-black text-white">0</p><p class="mt-2 text-sm text-slate-400">costi per usare il sito</p>
+        </div>
+        <div class="mt-8 rounded-2xl border border-white/10 bg-white/[.04] p-5">
+          <p class="text-3xl font-black text-cyan-200">100%</p><p class="mt-2 text-sm text-slate-400">consigli in italiano</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-14 lg:px-8 lg:py-20">
+    <section id="catalogo" aria-labelledby="catalog-title">
+      <div class="mb-8 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[.18em] text-cyan-300">Scelte pratiche</p>
+          <h2 id="catalog-title" class="mt-2 text-3xl font-black tracking-tight sm:text-4xl">Esplora il catalogo</h2>
+          <p class="mt-3 max-w-2xl text-slate-400">Filtra per categoria e budget. Seleziona fino a tre prodotti per metterli a confronto.</p>
+        </div>
+        <p id="result-count" class="text-sm text-slate-400" aria-live="polite">Caricamento prodotti…</p>
+      </div>
+
+      <div class="mb-7 grid gap-4 rounded-2xl border border-white/10 bg-panel/70 p-4 sm:grid-cols-2 sm:p-5">
+        <label class="text-sm font-semibold text-slate-300" for="category-filter">Categoria
+          <select id="category-filter" class="focus-ring mt-2 block w-full rounded-xl border border-white/10 bg-ink px-3 py-3 text-slate-100">
+            <option value="all">Tutte le categorie</option>
+            <option value="pc-gaming">PC Gaming Economici</option>
+            <option value="portatili">PC Portatili per studio e lavoro</option>
+            <option value="periferiche">Monitor, tastiere e mouse</option>
+            <option value="scrivania-audio">Accessori scrivania e audio</option>
+          </select>
+        </label>
+        <label class="text-sm font-semibold text-slate-300" for="price-filter">Fascia di prezzo
+          <select id="price-filter" class="focus-ring mt-2 block w-full rounded-xl border border-white/10 bg-ink px-3 py-3 text-slate-100">
+            <option value="all">Qualsiasi prezzo</option>
+            <option value="0-100">Fino a 100 €</option>
+            <option value="101-400">101–400 €</option>
+            <option value="401-600">401–600 €</option>
+            <option value="601-1000">601–1.000 €</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="error-message" class="hidden rounded-2xl border border-rose-400/30 bg-rose-400/10 p-5 text-rose-100" role="alert"></div>
+      <div id="product-grid" class="grid gap-5 md:grid-cols-2 xl:grid-cols-3" aria-live="polite"></div>
+      <p id="empty-message" class="hidden rounded-2xl border border-white/10 bg-panel p-8 text-center text-slate-400">Nessun prodotto in questa fascia. Prova a cambiare i filtri.</p>
+    </section>
+
+    <section id="confronto" class="mt-20 scroll-mt-8" aria-labelledby="compare-title">
+      <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[.18em] text-violet-300">A colpo d'occhio</p>
+          <h2 id="compare-title" class="mt-2 text-3xl font-black tracking-tight">Confronto rapido</h2>
+          <p class="mt-2 text-sm text-slate-400">Scegli i prodotti dal catalogo per aggiungerli qui.</p>
+        </div>
+        <button id="clear-compare" class="focus-ring hidden self-start rounded-lg border border-white/15 px-3 py-2 text-sm text-slate-300 hover:bg-white/5 sm:self-auto" type="button">Svuota confronto</button>
+      </div>
+      <div id="compare-empty" class="rounded-2xl border border-dashed border-white/15 bg-white/[.02] p-8 text-center text-slate-500">Nessun prodotto selezionato per il confronto.</div>
+      <div id="compare-wrap" class="hidden overflow-x-auto rounded-2xl border border-white/10">
+        <table class="w-full min-w-[620px] border-collapse text-left text-sm">
+          <caption class="sr-only">Confronto dei prodotti selezionati</caption>
+          <thead id="compare-head" class="bg-white/[.06] text-slate-200"></thead>
+          <tbody id="compare-body" class="divide-y divide-white/10 bg-panel/60"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#070a11]">
+    <div class="mx-auto grid max-w-7xl gap-8 px-5 py-10 md:grid-cols-[1fr_auto] lg:px-8">
+      <div>
+        <a class="focus-ring rounded font-bold tracking-tight" href="#">setup<span class="text-cyan-300">smart</span><span class="text-slate-500">.it</span></a>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-slate-500">Guide e confronti per scegliere con più consapevolezza. Prezzi e disponibilità possono cambiare: controlla sempre i dettagli aggiornati nella pagina del venditore.</p>
+        <p class="mt-4 max-w-3xl text-sm leading-6 text-slate-400"><strong class="text-slate-200">Informativa affiliazione:</strong> In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</p>
+      </div>
+      <p class="self-end text-xs text-slate-600">© <span id="current-year"></span> setupsmart.it · Prezzi indicativi, non aggiornati in tempo reale.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var products = [];
+      var selected = [];
+      var grid = document.getElementById("product-grid");
+      var categoryFilter = document.getElementById("category-filter");
+      var priceFilter = document.getElementById("price-filter");
+      var resultCount = document.getElementById("result-count");
+      var errorMessage = document.getElementById("error-message");
+
+      function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, function (char) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char];
+        });
+      }
+
+      function amazonUrl(product) {
+        return "https://www.amazon.it/s?" + new URLSearchParams({
+          k: product.amazonQuery,
+          tag: product.tag
+        }).toString();
+      }
+
+      function productCard(product) {
+        var checked = selected.indexOf(product.id) !== -1;
+        var specs = Object.keys(product.specs).map(function (key) {
+          return '<div class="flex justify-between gap-3 border-b border-white/[.06] py-2 last:border-0"><dt class="text-slate-500">' +
+            escapeHtml(key) + '</dt><dd class="text-right font-medium text-slate-300">' + escapeHtml(product.specs[key]) + '</dd></div>';
+        }).join("");
+        var pros = product.pros.map(function (item) { return '<li class="flex gap-2"><span class="text-emerald-300" aria-hidden="true">+</span><span>' + escapeHtml(item) + '</span></li>'; }).join("");
+        var cons = product.cons.map(function (item) { return '<li class="flex gap-2"><span class="text-amber-300" aria-hidden="true">−</span><span>' + escapeHtml(item) + '</span></li>'; }).join("");
+        return '<article class="flex flex-col rounded-2xl border border-white/10 bg-panel/70 p-5 transition hover:border-cyan-300/30 hover:shadow-glow">' +
+          '<div class="mb-4 flex items-start justify-between gap-3"><span class="rounded-full border border-cyan-300/15 bg-cyan-300/5 px-2.5 py-1 text-xs font-semibold text-cyan-200">' + escapeHtml(product.categoryLabel) + '</span>' +
+          '<label class="flex cursor-pointer items-center gap-2 text-xs text-slate-400"><input class="compare-toggle accent-cyan-300" type="checkbox" value="' + escapeHtml(product.id) + '" ' + (checked ? "checked" : "") + ' aria-label="Aggiungi ' + escapeHtml(product.name) + ' al confronto">Confronta</label></div>' +
+          '<h3 class="text-lg font-bold leading-snug text-white">' + escapeHtml(product.name) + '</h3>' +
+          '<p class="mt-2 min-h-12 text-sm leading-6 text-slate-400">' + escapeHtml(product.summary) + '</p>' +
+          '<div class="my-4 rounded-xl bg-ink/70 px-4 py-3"><p class="text-xs uppercase tracking-wider text-slate-500">Prezzo indicativo</p><p class="mt-1 text-2xl font-black text-cyan-200">' + escapeHtml(product.priceLabel) + '</p></div>' +
+          '<dl class="text-sm">' + specs + '</dl>' +
+          '<div class="mt-4 grid gap-4 text-xs leading-5 text-slate-400 sm:grid-cols-2"><div><p class="mb-2 font-bold text-emerald-200">Punti di forza</p><ul class="space-y-1.5">' + pros + '</ul></div><div><p class="mb-2 font-bold text-amber-200">Da considerare</p><ul class="space-y-1.5">' + cons + '</ul></div></div>' +
+          '<a class="focus-ring mt-5 block rounded-xl bg-white/[.07] px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-cyan-300 hover:text-slate-950" href="' + escapeHtml(amazonUrl(product)) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">Cerca su Amazon <span aria-hidden="true">↗</span></a>' +
+          '</article>';
+      }
+
+      function renderCompare() {
+        var items = products.filter(function (product) { return selected.indexOf(product.id) !== -1; });
+        var empty = document.getElementById("compare-empty");
+        var wrap = document.getElementById("compare-wrap");
+        var clear = document.getElementById("clear-compare");
+        empty.classList.toggle("hidden", items.length > 0);
+        wrap.classList.toggle("hidden", items.length === 0);
+        clear.classList.toggle("hidden", items.length === 0);
+        if (!items.length) return;
+
+        document.getElementById("compare-head").innerHTML = "<tr><th scope=\"col\" class=\"p-4 font-semibold text-slate-400\">Caratteristica</th>" +
+          items.map(function (item) { return '<th scope="col" class="min-w-52 p-4 align-top font-bold text-white">' + escapeHtml(item.name) + '</th>'; }).join("") + "</tr>";
+
+        var rows = [
+          { label: "Categoria", value: function (item) { return item.categoryLabel; } },
+          { label: "Prezzo indicativo", value: function (item) { return item.priceLabel; } },
+          { label: "Specifiche", value: function (item) { return Object.keys(item.specs).map(function (key) { return key + ": " + item.specs[key]; }).join(" · "); } },
+          { label: "Punti di forza", value: function (item) { return item.pros.join(" · "); } }
+        ];
+        document.getElementById("compare-body").innerHTML = rows.map(function (row) {
+          return "<tr><th scope=\"row\" class=\"whitespace-nowrap p-4 font-semibold text-slate-400\">" + escapeHtml(row.label) + "</th>" +
+            items.map(function (item) { return '<td class="p-4 leading-6 text-slate-300">' + escapeHtml(row.value(item)) + '</td>'; }).join("") + "</tr>";
+        }).join("");
+      }
+
+      function renderProducts() {
+        var category = categoryFilter.value;
+        var bounds = priceFilter.value.split("-");
+        var min = priceFilter.value === "all" ? 0 : Number(bounds[0]);
+        var max = priceFilter.value === "all" ? Infinity : Number(bounds[1]);
+        var visible = products.filter(function (product) {
+          return (category === "all" || product.category === category) && product.price >= min && product.price <= max;
+        });
+        grid.innerHTML = visible.map(productCard).join("");
+        document.getElementById("empty-message").classList.toggle("hidden", visible.length > 0);
+        resultCount.textContent = visible.length + (visible.length === 1 ? " prodotto" : " prodotti");
+        Array.prototype.forEach.call(grid.querySelectorAll(".compare-toggle"), function (checkbox) {
+          checkbox.addEventListener("change", function () {
+            if (checkbox.checked && selected.length >= 3) {
+              checkbox.checked = false;
+              resultCount.textContent = "Puoi confrontare al massimo 3 prodotti.";
+              return;
+            }
+            if (checkbox.checked) selected.push(checkbox.value);
+            else selected = selected.filter(function (id) { return id !== checkbox.value; });
+            renderCompare();
+          });
+        });
+      }
+
+      categoryFilter.addEventListener("change", renderProducts);
+      priceFilter.addEventListener("change", renderProducts);
+      document.getElementById("clear-compare").addEventListener("click", function () {
+        selected = [];
+        renderProducts();
+        renderCompare();
+      });
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      fetch("./products.json")
+        .then(function (response) {
+          if (!response.ok) throw new Error("Risposta HTTP " + response.status);
+          return response.json();
+        })
+        .then(function (data) {
+          if (!Array.isArray(data)) throw new Error("Il catalogo non è un elenco JSON valido.");
+          products = data;
+          renderProducts();
+          renderCompare();
+        })
+        .catch(function (error) {
+          errorMessage.textContent = "Non è stato possibile caricare il catalogo. Avvia un server statico nella cartella del progetto e ricarica la pagina. Dettaglio: " + error.message;
+          errorMessage.classList.remove("hidden");
+          resultCount.textContent = "Catalogo non disponibile";
+        });
+    }());
+  </script>
+</body>
+</html>
