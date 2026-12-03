@@ -1,0 +1,32 @@
+.ad-slot {
+  min-height: 92px;
+  border: 1px dashed rgba(148, 163, 184, .17);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, .24);
+  color: #64748b;
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.cookie-consent {
+  position: fixed;
+  z-index: 50;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  max-width: 760px;
+  margin-left: auto;
+  border: 1px solid rgba(148, 163, 184, .22);
+  border-radius: 16px;
+  background: rgba(13, 20, 32, .98);
+  padding: 1rem;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, .48);
+  color: #e2e8f0;
+}
+
+.cookie-consent a {
+  color: #a5f3fc;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
