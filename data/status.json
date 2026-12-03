@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-03T20:16:27Z",
+  "curated_count": 58,
+  "live_count": 0,
+  "total_count": 58,
+  "category_counts": {
+    "desktop": 12,
+    "laptop": 21,
+    "monitor": 14,
+    "periferiche": 11
+  },
+  "platform_counts": {
+    "amazon": 54,
+    "ebay": 2,
+    "subito": 2
+  },
+  "condition_counts": {
+    "nuovo": 48,
+    "ricondizionato": 8,
+    "usato": 2
+  },
+  "live_updated_at": null,
+  "live_refresh": "segreti eBay assenti; uso la cache disponibile",
+  "catalog_hash": "b657e3101342af3ecaa9d998cff51740b61e772b5488140a239cb3e83c5aad9a"
+}
