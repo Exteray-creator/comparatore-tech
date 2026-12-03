@@ -292,7 +292,7 @@ def fetch_ebay_items(token: str, campid: str) -> list[dict[str, Any]]:
             if item and item["id"] not in seen_ids:
                 seen_ids.add(item["id"])
                 items.append(item)
-    return items
+    return sorted(items, key=lambda item: item["id"])
 
 
 def main() -> int:
@@ -316,10 +316,14 @@ def main() -> int:
         token = get_ebay_token(client_id, client_secret)
         fresh_items = fetch_ebay_items(token, campid)
         fresh_items = validate_items(fresh_items, "annunci eBay appena acquisiti")
-        live_updated_at = utc_now()
-        live_data = {"updated_at": live_updated_at, "items": fresh_items}
-        write_json(LIVE_PATH, live_data)
-        live_items = fresh_items
+        if fresh_items != sorted(cached_live, key=lambda item: item["id"]) or not live_data.get("updated_at"):
+            live_updated_at = utc_now()
+            live_data = {"updated_at": live_updated_at, "items": fresh_items}
+            write_json(LIVE_PATH, live_data)
+            live_items = fresh_items
+        else:
+            live_updated_at = live_data["updated_at"]
+            live_items = cached_live
         refresh_state = "aggiornato"
     else:
         live_items = cached_live
