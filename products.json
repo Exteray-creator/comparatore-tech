@@ -6,6 +6,10 @@
     "categoryLabel": "PC Gaming Economici",
     "price": 399,
     "priceLabel": "circa 399 €",
+    "rating": 8.6,
+    "valueScore": 9.4,
+    "badge": "Scelta Economica",
+    "icon": "desktop",
     "summary": "Configurazione entry-level per eSport e giochi leggeri, con grafica integrata.",
     "specs": {
       "Processore": "AMD Ryzen 5 5600G, 6 core",
@@ -16,7 +20,7 @@
     },
     "pros": ["Costo contenuto", "Grafica integrata: niente scheda video dedicata", "RAM dual-channel consigliata"],
     "cons": ["Non adatto ai giochi AAA recenti con dettagli alti", "La memoria condivisa riduce la RAM disponibile"],
-    "amazonQuery": "PC gaming Ryzen 5 5600G 16GB 500GB",
+    "amazonQuery": "PC desktop gaming Ryzen 5 5600G 16GB 500GB",
     "tag": "TUOTAG-21"
   },
   {
@@ -26,6 +30,10 @@
     "categoryLabel": "PC Gaming Economici",
     "price": 599,
     "priceLabel": "circa 599 €",
+    "rating": 9.2,
+    "valueScore": 9.6,
+    "badge": "Best Buy",
+    "icon": "desktop",
     "summary": "Una base concreta per giocare in Full HD grazie alla scheda video dedicata.",
     "specs": {
       "Processore": "AMD Ryzen 5 5500, 6 core",
@@ -36,7 +44,7 @@
     },
     "pros": ["GPU dedicata da 8 GB", "Buon equilibrio per il Full HD", "SSD capiente"],
     "cons": ["Prezzo legato alle offerte dei singoli componenti", "Verificare alimentatore e compatibilità prima dell'assemblaggio"],
-    "amazonQuery": "PC gaming Ryzen 5 5500 RX 6600 16GB 1TB",
+    "amazonQuery": "PC gaming Ryzen 5 5500 Radeon RX 6600 16GB 1TB",
     "tag": "TUOTAG-21"
   },
   {
@@ -46,6 +54,10 @@
     "categoryLabel": "PC Gaming Economici",
     "price": 799,
     "priceLabel": "circa 799 €",
+    "rating": 9.0,
+    "valueScore": 8.8,
+    "badge": "Best Buy",
+    "icon": "desktop",
     "summary": "Configurazione di fascia alta economica per un'esperienza Full HD più fluida.",
     "specs": {
       "Processore": "AMD Ryzen 5 5600, 6 core",
@@ -56,7 +68,7 @@
     },
     "pros": ["Scheda video dedicata di generazione recente", "Adatto a monitor ad alto refresh in molti giochi", "Componenti aggiornabili"],
     "cons": ["La stima può variare sensibilmente con le offerte", "Non include necessariamente Windows o periferiche"],
-    "amazonQuery": "PC gaming Ryzen 5 5600 RX 7600 16GB 1TB",
+    "amazonQuery": "PC gaming Ryzen 5 5600 Radeon RX 7600 16GB 1TB",
     "tag": "TUOTAG-21"
   },
   {
@@ -66,6 +78,10 @@
     "categoryLabel": "PC Portatili",
     "price": 499,
     "priceLabel": "circa 499 €",
+    "rating": 8.3,
+    "valueScore": 8.9,
+    "badge": "Scelta Economica",
+    "icon": "laptop",
     "summary": "Portatile essenziale per studio, videolezioni e attività d'ufficio.",
     "specs": {
       "Processore": "AMD Ryzen 5 serie 7000 (variante da verificare)",
@@ -76,7 +92,7 @@
     },
     "pros": ["Schermo ampio per lavorare", "Configurazione da 16 GB adatta al multitasking", "Facile da trasportare"],
     "cons": ["Le specifiche cambiano tra le varianti Aspire 3", "Non è pensato per il gaming impegnativo"],
-    "amazonQuery": "Acer Aspire 3 15 Ryzen 5 16GB 512GB",
+    "amazonQuery": "Acer Aspire 3 A315 Ryzen 5 16GB 512GB",
     "tag": "TUOTAG-21"
   },
   {
@@ -86,6 +102,10 @@
     "categoryLabel": "PC Portatili",
     "price": 579,
     "priceLabel": "circa 579 €",
+    "rating": 8.7,
+    "valueScore": 8.7,
+    "badge": "Best Buy",
+    "icon": "laptop",
     "summary": "Notebook sottile per produttività, navigazione e studio in mobilità.",
     "specs": {
       "Processore": "AMD Ryzen 5 serie 7000 (variante da verificare)",
@@ -96,7 +116,7 @@
     },
     "pros": ["Profilo sottile e peso contenuto per la categoria", "Buono per suite da ufficio e studio", "SSD rapido"],
     "cons": ["Nome commerciale condiviso da più configurazioni", "Controllare porte, RAM e sistema operativo nell'offerta"],
-    "amazonQuery": "Lenovo IdeaPad Slim 3 15 Ryzen 5 16GB 512GB",
+    "amazonQuery": "Lenovo IdeaPad Slim 3 15ABR8 Ryzen 5 16GB 512GB",
     "tag": "TUOTAG-21"
   },
   {
@@ -106,6 +126,10 @@
     "categoryLabel": "Monitor, tastiere e mouse",
     "price": 149,
     "priceLabel": "circa 149 €",
+    "rating": 8.9,
+    "valueScore": 9.0,
+    "badge": "Best Buy",
+    "icon": "monitor",
     "summary": "Monitor Full HD ad alto refresh per gaming e uso quotidiano.",
     "specs": {
       "Pannello": "IPS, 23,8 pollici",
@@ -116,7 +140,7 @@
     },
     "pros": ["Immagine IPS e refresh elevato", "Dimensione versatile per scrivanie compatte", "Adatto anche al lavoro quotidiano"],
     "cons": ["Per sfruttare 165 Hz serve una GPU adeguata", "Controllare accessori e revisione esatta del modello"],
-    "amazonQuery": "AOC 24G2SP monitor 24 165Hz",
+    "amazonQuery": "AOC 24G2SP monitor IPS 24 165Hz",
     "tag": "TUOTAG-21"
   },
   {
@@ -126,6 +150,10 @@
     "categoryLabel": "Monitor, tastiere e mouse",
     "price": 39,
     "priceLabel": "circa 39 €",
+    "rating": 8.1,
+    "valueScore": 9.2,
+    "badge": "Scelta Economica",
+    "icon": "keyboard",
     "summary": "Set wireless silenzioso e pratico per studio e postazione condivisa.",
     "specs": {
       "Layout": "Tastiera full-size, layout da scegliere",
@@ -136,7 +164,7 @@
     },
     "pros": ["Un solo ricevitore per entrambi i dispositivi", "Tasti progettati per ridurre il rumore", "Soluzione completa a basso costo"],
     "cons": ["Non è una tastiera meccanica", "Verificare il layout italiano prima dell'acquisto"],
-    "amazonQuery": "Logitech MK295 Silent tastiera mouse layout italiano",
+    "amazonQuery": "Logitech MK295 Silent tastiera mouse wireless layout italiano",
     "tag": "TUOTAG-21"
   },
   {
@@ -146,6 +174,10 @@
     "categoryLabel": "Monitor, tastiere e mouse",
     "price": 29,
     "priceLabel": "circa 29 €",
+    "rating": 8.5,
+    "valueScore": 9.1,
+    "badge": "Scelta Economica",
+    "icon": "mouse",
     "summary": "Mouse leggero e semplice per iniziare con il gaming su PC.",
     "specs": {
       "Sensore": "Ottico, fino a 8.000 DPI (specifica produttore)",
@@ -156,7 +188,7 @@
     },
     "pros": ["Prezzo accessibile", "Forma compatta e simmetrica", "DPI configurabili"],
     "cons": ["Solo connessione cablata", "Le dimensioni possono non essere ideali per mani grandi"],
-    "amazonQuery": "Logitech G203 LIGHTSYNC mouse gaming",
+    "amazonQuery": "Logitech G203 LIGHTSYNC mouse gaming cablato",
     "tag": "TUOTAG-21"
   },
   {
@@ -166,6 +198,10 @@
     "categoryLabel": "Scrivania e audio",
     "price": 25,
     "priceLabel": "circa 25 €",
+    "rating": 7.8,
+    "valueScore": 8.6,
+    "badge": "Scelta Economica",
+    "icon": "desk",
     "summary": "Rialzo da scrivania per portare lo schermo a un'altezza più comoda.",
     "specs": {
       "Tipo": "Supporto rialzo da scrivania",
@@ -186,6 +222,10 @@
     "categoryLabel": "Scrivania e audio",
     "price": 45,
     "priceLabel": "circa 45 €",
+    "rating": 8.4,
+    "valueScore": 8.9,
+    "badge": "Best Buy",
+    "icon": "audio",
     "summary": "Coppia di speaker compatti per musica, videochiamate e contenuti multimediali.",
     "specs": {
       "Formato": "Coppia di speaker stereo da scrivania",
@@ -196,7 +236,7 @@
     },
     "pros": ["Ingombro ridotto", "Connessione semplice per la scrivania", "Alternativa agli speaker integrati del laptop"],
     "cons": ["Bassi limitati rispetto a casse con subwoofer", "Verificare cavi e modalità incluse nella confezione"],
-    "amazonQuery": "Creative Pebble V3 altoparlanti USB-C",
+    "amazonQuery": "Creative Pebble V3 altoparlanti USB-C Bluetooth",
     "tag": "TUOTAG-21"
   }
 ]
